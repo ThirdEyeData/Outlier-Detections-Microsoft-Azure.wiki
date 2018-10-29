@@ -32,3 +32,8 @@ Create Azure AD application and obtain App id and Authentication key by followin
 6. Press **Next** button at the bottom to start deployment.
 
 ### Step 03: Activate Azure Data Factory Pipeline
+1. Visit Azure Portal and open resource group provisioned through this deployment.
+2. Open Azure Data Factory instance inside the resource group.
+3. Click **Author and Monitor** button present on Azure Data Factory overview blade to open ADF studio.
+4. Select **Author** tab on ADF studio.
+![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/ADF01.JPG)
