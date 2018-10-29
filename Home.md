@@ -17,3 +17,8 @@ Following is the list of technologies used in this project:
 ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/Architecture%20Diagram.JPG)
 
 User will drop or design system which can drop web log files to particular container in Azure Storage Account provisioned by this deployment at at regular intervals. In the backend Azure Data Factory will pickup these files at the same frequency and perform operations on it to clean and structure the data. Structured data will be persisted in SQL DB / SQL DW. This structured data will be visualized using Power BI.
+
+## Deployment Steps
+
+### Step 01
+Create Azure AD application and obtain App id and Authentication key by following steps mentioned at this [link.](https://docs.microsoft.com/en-au/azure/active-directory/develop/howto-create-service-principal-portal)
