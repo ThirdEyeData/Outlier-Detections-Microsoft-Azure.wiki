@@ -22,3 +22,10 @@ User will drop or design system which can drop web log files to particular conta
 
 ### Step 01
 Create Azure AD application and obtain App id and Authentication key by following steps mentioned at this [link.](https://docs.microsoft.com/en-au/azure/active-directory/develop/howto-create-service-principal-portal)
+
+### Step 02
+1. Hit [deployment link](https://deploy.azure.com/?repository=https://github.com/ThirdEyeData/OutlierDetection#/form/setup)to open **Deploy to Azure** page.
+2. Select appropriate **Directory** and **Subscription**.
+3. Select option **Create New** for Resource Group and enter desired resource group name.
+4. Enter appropriate user name and password in **Sql User Name** and **Sql Password** field respectively. Note down this credentials as it would be used for accessing SQL Server provisioned by this deployment.
+5. Enter Azure AD App Id and Authentication Key obtained in step 01 as **Service Principal ID** and **Service Principal Key** respectively.
