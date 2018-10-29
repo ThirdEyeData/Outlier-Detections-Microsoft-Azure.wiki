@@ -1,0 +1,19 @@
+# Web Log Analytics
+
+## Description
+This project processes **Apache compliant web log files** to derive inferences hidden in web log data.
+This project cleans, structures web log data and visualizes it.
+
+## Architecture
+This project has developed data transformation system using Microsoft Azure technologies.
+Following is the list of technologies used in this project:
+1. **Azure Storage Account**: To persist unstructured raw data files and archival of processed output.
+2. **Azure Data Factory**: Data orchestration and scheduled job execution
+3. **Azure SQL DW/DB**: Structured output storage and querying
+4. **OnDemand HDInsight Cluster**: To execute spark job for cleaning and structuring of data
+5. **Batch Account**: For execution of custom ADF activities
+6. **Power BI**: Data visualization
+
+![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/Architecture%20Diagram.JPG)
+
+User will drop or design system which can drop web log files to particular container in Azure Storage Account provisioned by this deployment at at regular intervals. In the backend Azure Data Factory will pickup these files at the same frequency and perform operations on it to clean and structure the data. Structured data will be persisted in SQL DB / SQL DW. This structured data will be visualized using Power BI.
