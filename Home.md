@@ -44,7 +44,7 @@ Create Azure AD application and obtain App id and Authentication key by followin
 9. Press **Publish All** button present on top of ADF studio to activate data factory. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/ADF03.JPG)
 
 ### Step 04: Make a data source connection in Power BI
-1. Open Power BI Desktop file **** on local machine, placed in this repository.
+1. Open Power BI Desktop file **ThirdEye - ARM Template-Pattern 1 Insights.pbix** placed in current repository, on your local machine.
 2. Hit **Home > Edit Queries** button present on menu bar. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2001.JPG)
 3. On Query Editor window, press menu **Home > Data source settings**. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2002.JPG)
 4. Select data source present on Data source settings window and press button **Change Source** present at the bottom of window. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2003.JPG)
@@ -56,4 +56,4 @@ Create Azure AD application and obtain App id and Authentication key by followin
 <br/>Now have a look on all visuals present on Power BI file.
 
 ## Power BI Visuals
-Power BI Visuals are described PPT file.
+Power BI Visuals are described in **ThirdEye - Web Log Analytics - Power BI Visuals.PPTX** file, present in this repository.
