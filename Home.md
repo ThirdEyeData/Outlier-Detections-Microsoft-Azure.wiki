@@ -52,4 +52,5 @@ Create Azure AD application and obtain App id and Authentication key by followin
 6. Again select data source present on Data source settings window and press button **Edit Permissions** present at the bottom of window. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2005.JPG)
 7. On Edit Permissions window, press **Edit** button. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2006.JPG)
 8. On next popup window, ensure **Database** tab is selected and enter credentials of SQL server supplied while initiating this deployment. Press **Save** button to save credentials.<br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2007.JPG)
-9. Close all popup windows, press **Close & Apply** button present on menu bar of Query Editor window.<br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2008.JPG).
+9. Close all popup windows, press **Close & Apply** button present on menu bar of Query Editor window to finalize change in database connection.<br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2008.JPG).
+Now have a look on all visuals present on Power BI file.
