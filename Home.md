@@ -46,4 +46,10 @@ Create Azure AD application and obtain App id and Authentication key by followin
 ### Step 04: Make a data source connection in Power BI
 1. Open Power BI Desktop file **** on local machine, placed in this repository.
 2. Hit **Home > Edit Queries** button present on menu bar. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2001.JPG)
-3. 
+3. On Query Editor window, press menu **Home > Data source settings**. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2002.JPG)
+4. Select data source present on Data source settings window and press button **Change Source** present at the bottom of window. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2003.JPG)
+5. On SQL Server database window, enter the name of SQL server present in Azure resource group provisioned by this deployment. Press **Ok** button at the bottom.<br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2004.JPG)
+6. Again select data source present on Data source settings window and press button **Edit Permissions** present at the bottom of window. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2005.JPG)
+7. On Edit Permissions window, press **Edit** button. <br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2006.JPG)
+8. On next popup window, ensure **Database** tab is selected and enter credentials of SQL server supplied while initiating this deployment. Press **Save** button to save credentials.<br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2007.JPG)
+9. Close all popup windows, press **Close & Apply** button present on menu bar of Query Editor window.<br/> ![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/Power%20BI%2008.JPG).
