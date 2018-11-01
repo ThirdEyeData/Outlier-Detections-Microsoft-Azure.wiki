@@ -1,4 +1,3 @@
-# Architecture and Deployment Guide
 
 ## Architecture
 This project has developed data transformation system using Microsoft Azure technologies.
