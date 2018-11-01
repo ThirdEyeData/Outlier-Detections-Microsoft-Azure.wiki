@@ -1,9 +1,4 @@
-# Web Log Analytics
-
-## Description
-This project processes **Apache compliant web log files** to derive inferences hidden in web log data.
-This project cleans, structures web log data and visualizes it. <br/><br/>
-![](https://github.com/ThirdEyeData/OutlierDetection/blob/master/WikiImages/ServerTraffic.JPG)
+# Architecture and Deployment Guide
 
 ## Architecture
 This project has developed data transformation system using Microsoft Azure technologies.
